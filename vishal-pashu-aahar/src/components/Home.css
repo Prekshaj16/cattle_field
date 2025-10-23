@@ -1,0 +1,98 @@
+/* ===== Home Section Layout ===== */
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+   background-color: #fffdf7;
+  flex-wrap: wrap;
+  overflow: hidden;
+}
+
+/* ===== Text Section ===== */
+.home-content {
+  flex: 1 1 50%;
+  padding: 5% 5%;
+  box-sizing: border-box;
+}
+
+.home-content h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.home-content p {
+  color: rgb(79, 74, 74);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.home-btn {
+  display: inline-block;
+  background-color: #90d790;
+  color: #557a3b;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: rgb(160, 193, 160);
+}
+
+/* ===== Image Section ===== */
+.home-image {
+  flex: 1 1 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-image img {
+  width: 100%;
+  height: 100%;
+  max-height: 100vh; /* ensures it doesn't overflow */
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== Responsive Styling ===== */
+@media (max-width: 900px) {
+  .home {
+    flex-direction: column-reverse;
+    height: auto;
+    text-align: center;
+  }
+
+  .home-content {
+    flex: 1 1 100%;
+    padding: 15px 5%;
+  }
+
+  .home-content h1 {
+    font-size: 2rem;
+  }
+
+  .home-content p {
+    font-size: 1rem;
+  }
+
+  .home-image {
+    flex: 1 1 100%;
+    height: 300px;
+  }
+
+  .home-image img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .home-btn {
+    margin-top: 10px;
+  }
+}

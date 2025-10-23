@@ -1,0 +1,45 @@
+/* -------- GLOBAL STYLES -------- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+   background-color: #fffdf7;
+  color: #2e2e2e;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+main {
+  flex: 1;
+  padding: 15px;
+
+}
+
+
+h1, h2, h3 {
+  color: #557a3b;
+  font-weight: 600;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Smooth transitions for hover effects */
+a, button {
+  transition: all 0.3s ease;
+}
+
+/* For small devices */
+@media (max-width: 600px) {
+  main {
+    padding: 17px;
+  }
+}

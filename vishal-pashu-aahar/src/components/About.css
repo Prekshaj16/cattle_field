@@ -1,0 +1,116 @@
+.about {
+  margin: 20px auto;
+  padding: 20px 40px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  background-image: url("../assets/about.png"); /* background image only for About section */
+  background-size: cover; /* ensures image covers entire area */
+  background-position: center; /* keeps image centered */
+  background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+  color: #2e2e2e;
+}
+
+/* Light overlay for better text readability */
+.about::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.7); /* adjust opacity as needed */
+  z-index: 0;
+}
+
+/* Keep text content above overlay */
+.about-content {
+  position: relative;
+  z-index: 1;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+/* Scroll animation */
+.about-content.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about:hover {
+  transform: translateY(-7px);
+}
+
+.about h2 {
+  color: #557a3b;
+  font-size: 1.9rem;
+  margin-bottom: 25px;
+  font-weight: 700;
+  position: relative;
+  z-index: 1;
+}
+
+.about p {
+  color: #2e2e2e;
+  font-size: 1.1rem;
+  line-height: 1.9;
+  margin-bottom: 20px;
+  transition: all 0.5s ease;
+  position: relative;
+  z-index: 1;
+}
+
+/* Optional subtle image beside content for PC */
+.about-image {
+  float: right;
+  width: 40%;
+  margin-left: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.about-image:hover {
+  transform: scale(1.03);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .about {
+    padding: 30px 40px;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .about h2 {
+    font-size: 2.2rem;
+  }
+
+  .about p {
+    font-size: 1.15rem;
+  }
+
+  .about-image {
+    float: none;
+    width: 100%;
+    margin: 20px 0 0 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .about {
+    padding: 20px 15px;
+    text-align: center;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .about h2 {
+    font-size: 1.8rem;
+  }
+
+  .about p {
+    font-size: 1rem;
+  }
+}
